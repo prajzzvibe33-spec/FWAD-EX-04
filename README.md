@@ -141,7 +141,7 @@ Execute the program using runserver command.
 ```
 
 ## OUTPUT:
-<img width="1452" height="1083" alt="Jai Prajana Slot Timetable" src="https://github.com/user-attachments/assets/74a666eb-8d7c-4eae-8e77-4f0dd7cdfc85" />
+<img width="1452" height="1001" alt="Jai Prajana Slot Timetable" src="https://github.com/user-attachments/assets/b073a4c6-2484-4566-8f5c-a48a5290c21c" />
 
 
 ## RESULT:
